@@ -1,6 +1,6 @@
 # Lead Friendly
 
-Lead Friendly is an AI phone agent with a built-in CRM for small businesses.
+Lead Friendly is an AI receptionist with a built-in CRM for small businesses. It does not sell lead lists or contact data: it answers and follows up with a business's own callers and leads.
 
 It answers your business line 24/7 as your business, texts back missed calls, books appointments on your calendar, and logs every call, text and email on the contact's timeline with recordings, transcripts and summaries. Paste your website and the agent learns your services and hours. The CRM, the AI voice agents and the telephony are on one plan, so there is one bill and one contact record.
 
